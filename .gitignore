@@ -1,0 +1,19 @@
+.venv310/
+__pycache__/
+.ruff_cache/
+
+# Large datasets and local preprocessing outputs
+datasets/
+slid_window_benchmark.mat
+slid_window_benchmark_label.mat
+slid_window_beta.mat
+slid_window_beta_label.mat
+
+# Runtime logs / pids
+artifacts/*.log
+artifacts/*.out
+artifacts/*.pid
+artifacts/repro/*.log
+
+# Python cache files
+*.pyc
